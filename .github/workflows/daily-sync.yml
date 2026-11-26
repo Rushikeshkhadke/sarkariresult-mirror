@@ -45,6 +45,9 @@ jobs:
             --respect-robots \
             --user-agent "WebsiteDownloader/1.0"
 
+      - name: Build jobs index for the bot
+        run: downloader/.venv/bin/python build_jobs.py
+
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
