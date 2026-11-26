@@ -5,6 +5,9 @@ on:
     - cron: '0 8 * * *'   # Every day at 08:00 UTC (1:30 PM India time)
   workflow_dispatch:      # Manual run button
 
+permissions:
+  contents: write
+
 jobs:
   sync:
     runs-on: ubuntu-latest
