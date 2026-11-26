@@ -1,0 +1,5 @@
+# No secrets or credentials should ever be committed here.
+__pycache__/
+*.pyc
+*.log
+.DS_Store

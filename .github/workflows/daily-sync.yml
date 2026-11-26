@@ -1,0 +1,51 @@
+name: Daily Sarkari Result Sync
+
+on:
+  schedule:
+    - cron: '0 8 * * *'   # Every day at 08:00 UTC (1:30 PM India time)
+  workflow_dispatch:      # Manual run button
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main repo
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Clone website-downloader
+        run: git clone --depth 1 https://github.com/PKHarsimran/website-downloader.git downloader
+
+      - name: Install dependencies
+        run: |
+          cd downloader
+          python -m venv .venv
+          .venv/bin/pip install -e .
+
+      - name: Run scraper (24-hour update)
+        run: |
+          cd downloader
+          .venv/bin/website-downloader \
+            --url https://sarkariresult.com.cm/ \
+            --destination ../sarkariresult_backup \
+            --max-pages 300 \
+            --update \
+            --manifest ../sarkariresult_backup/crawl.json \
+            --threads 6 \
+            --respect-robots \
+            --user-agent "WebsiteDownloader/1.0"
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sarkariresult_backup/
+          git commit -m "chore: daily sync $(date +'%Y-%m-%d %H:%M:%S')" || echo "No new changes found"
+          git push
