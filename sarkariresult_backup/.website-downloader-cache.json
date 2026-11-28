@@ -5070,6 +5070,24 @@
       "status_code": 200,
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-25T112133.851.jpg"
     },
+    "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg": {
+      "assets": null,
+      "etag": "\"6b0a7696-1b1f0\"",
+      "kind": "asset",
+      "last_modified": "Sat, 28 Nov 2026 06:37:10 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg",
+      "status_code": 200,
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg"
+    },
+    "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg": {
+      "assets": null,
+      "etag": "\"6b0a7696-237ad\"",
+      "kind": "asset",
+      "last_modified": "Sat, 28 Nov 2026 06:37:10 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg",
+      "status_code": 200,
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg"
+    },
     "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Railway-RRB-Isolated-Categories-Recruitment-2026-Short-Notice.webp": {
       "assets": null,
       "etag": "\"6ad89dc3-3d81a\"",
@@ -6452,6 +6470,7 @@
     "https://sarkariresult.com.cm/2026-ssc-cpo-si-sep26/": {
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-10-02T115121.268-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-10-02T115121.268.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -21825,8 +21844,8 @@
     },
     "https://sarkariresult.com.cm/skau-non-teaching-2026/": {
       "assets": [
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-10-08T105016.846-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-10-08T105016.846.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -21887,11 +21906,11 @@
         "https://sarkariresult.com.cm/wp-content/themes/generatepress/assets/js/menu.min.js?ver=3.5.1",
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-150x150.png",
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-300x300.png",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-10-08T105016.846-1024x576.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-10-08T105016.846-300x169.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-10-08T105016.846-768x432.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-10-08T105016.846.jpg",
         "https://sarkariresult.com.cm/wp-content/uploads/2026/09/sarkari-result-logo-add-us-on-google.gif",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-300x169.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-768x432.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg",
         "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
         "https://www.googletagmanager.com/gtag/js?id=G-BX9PEPG50M",
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
@@ -25686,7 +25705,6 @@
     "https://sarkariresult.com.cm/up-special-tet-2026/": {
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-06T112551.038-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-06T112551.038.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -25741,7 +25759,6 @@
         "https://sarkariresult.com.cm/cf-fonts/s/open-sans/5.2.7/vietnamese/400/normal.woff2",
         "https://sarkariresult.com.cm/cf-fonts/s/open-sans/5.2.7/vietnamese/600/normal.woff2",
         "https://sarkariresult.com.cm/cf-fonts/s/open-sans/5.2.7/vietnamese/700/normal.woff2",
-        "https://sarkariresult.com.cm/wp-content/plugins/gp-premium/blog/functions/css/featured-images.min.css?ver=2.5.6",
         "https://sarkariresult.com.cm/wp-content/themes/generatepress/assets/css/components/comments.min.css?ver=3.5.1",
         "https://sarkariresult.com.cm/wp-content/themes/generatepress/assets/css/main.min.css?ver=3.5.1",
         "https://sarkariresult.com.cm/wp-content/themes/generatepress/assets/dist/modal.js?ver=3.5.1",
@@ -25768,7 +25785,6 @@
     "https://sarkariresult.com.cm/upcisb-cooperative-bank-2026/": {
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Official-Sarkari-Result-Since-2009-2026-09-07T120800.042-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Official-Sarkari-Result-Since-2009-2026-09-07T120800.042.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -25823,7 +25839,6 @@
         "https://sarkariresult.com.cm/cf-fonts/s/open-sans/5.2.7/vietnamese/400/normal.woff2",
         "https://sarkariresult.com.cm/cf-fonts/s/open-sans/5.2.7/vietnamese/600/normal.woff2",
         "https://sarkariresult.com.cm/cf-fonts/s/open-sans/5.2.7/vietnamese/700/normal.woff2",
-        "https://sarkariresult.com.cm/wp-content/plugins/gp-premium/blog/functions/css/featured-images.min.css?ver=2.5.6",
         "https://sarkariresult.com.cm/wp-content/themes/generatepress/assets/css/main.min.css?ver=3.5.1",
         "https://sarkariresult.com.cm/wp-content/themes/generatepress/assets/dist/modal.js?ver=3.5.1",
         "https://sarkariresult.com.cm/wp-content/themes/generatepress/assets/js/menu.min.js?ver=3.5.1",
@@ -37511,6 +37526,42 @@
       "path": "../sarkariresult_backup/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-25T112133.851.jpg",
       "status_code": 200,
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-25T112133.851.jpg"
+    },
+    "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg": {
+      "assets": null,
+      "etag": "\"6b0a7696-1b1f0\"",
+      "kind": "asset",
+      "last_modified": "Sat, 28 Nov 2026 06:37:10 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg",
+      "status_code": 200,
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg"
+    },
+    "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-300x169.jpg": {
+      "assets": null,
+      "etag": "\"6b0a7696-554b\"",
+      "kind": "asset",
+      "last_modified": "Sat, 28 Nov 2026 06:37:10 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-300x169.jpg",
+      "status_code": 200,
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-300x169.jpg"
+    },
+    "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-768x432.jpg": {
+      "assets": null,
+      "etag": "\"6b0a7696-1392d\"",
+      "kind": "asset",
+      "last_modified": "Sat, 28 Nov 2026 06:37:10 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-768x432.jpg",
+      "status_code": 200,
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-768x432.jpg"
+    },
+    "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg": {
+      "assets": null,
+      "etag": "\"6b0a7696-237ad\"",
+      "kind": "asset",
+      "last_modified": "Sat, 28 Nov 2026 06:37:10 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg",
+      "status_code": 200,
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg"
     },
     "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Indian-Coast-Guard-CGEPT-012027-022027-Exam-Date-300x169.jpg": {
       "assets": null,
