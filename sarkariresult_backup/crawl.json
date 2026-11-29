@@ -8,18 +8,18 @@
   "start_urls": [
     "https://sarkariresult.com.cm/"
   ],
-  "started_at": "2026-11-28T16:29:30.542317Z",
-  "finished_at": "2026-11-28T16:30:36.493231Z",
+  "started_at": "2026-11-29T16:37:43.244401Z",
+  "finished_at": "2026-11-29T16:38:46.175126Z",
   "completed": true,
   "termination_reason": "max_pages",
   "stats": {
     "pages_seen": 300,
     "assets_queued": 1724,
-    "elapsed_seconds": 65.28505539894104,
+    "elapsed_seconds": 62.5227792263031,
     "pages_cached": 0,
-    "assets_cached": 1614,
+    "assets_cached": 1620,
     "pages_written": 300,
-    "assets_written": 108,
+    "assets_written": 102,
     "errors": 2
   },
   "pages": [
@@ -3385,7 +3385,7 @@
         },
         {
           "level": 2,
-          "text": "AEES Teaching Various Post Online Form 2026"
+          "text": "AEES Teaching Various Post Online Form 2026 – Last Date Today"
         },
         {
           "level": 3,
@@ -25151,6 +25151,19 @@
       "depth": 0
     },
     {
+      "url": "https://sarkariresult.com.cm/mppsc-assistant-town-planner-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/mppsc-food-safety-officer-fso-recruitment-2025/",
       "local_path": "mppsc-food-safety-officer-fso-recruitment-2025/index.html",
       "status": "downloaded",
@@ -32866,11 +32879,11 @@
       "headings": [
         {
           "level": 1,
-          "text": "RPSC RAS Pre Exam City / Admit Card Date 2026"
+          "text": "RPSC RAS Pre Exam City Details 2026"
         },
         {
           "level": 2,
-          "text": "RPSC RAS Pre Exam City / Admit Card Date 2026"
+          "text": "RPSC RAS Pre Exam City Details 2026 – Out"
         },
         {
           "level": 3,
@@ -50160,15 +50173,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "UPESSC UP TGT Recruitment 2026 | Sarkari Result",
+      "title": "UPESSC UP TGT Correction / Edit Form 2026 | Sarkari Result",
       "headings": [
         {
           "level": 1,
-          "text": "UPESSC UP TGT Recruitment 2026"
+          "text": "UPESSC UP TGT Correction / Edit Form 2026"
         },
         {
           "level": 2,
-          "text": "UPESSC UP TGT Online Form 2026 (17,735 Posts) – Last Date Today"
+          "text": "UPESSC UP TGT Correction / Edit Form 2026"
         },
         {
           "level": 3,
@@ -50197,6 +50210,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Online Correction Link"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -57851,19 +57872,6 @@
       "depth": 0
     },
     {
-      "url": "https://sarkariresult.com.cm/upsssc-nakshanavish-and-manchitrak-2023-eligibility-result/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
       "url": "https://sarkariresult.com.cm/upsssc-otr-2026/",
       "local_path": "upsssc-otr-2026/index.html",
       "status": "downloaded",
@@ -63793,18 +63801,18 @@
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
@@ -73235,36 +73243,36 @@
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-300x169.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-300x169.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-768x432.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987-768x432.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-28T120700.987.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
