@@ -8,18 +8,18 @@
   "start_urls": [
     "https://sarkariresult.com.cm/"
   ],
-  "started_at": "2026-11-30T20:38:14.528283Z",
-  "finished_at": "2026-11-30T20:39:48.624932Z",
+  "started_at": "2026-12-02T05:12:59.333383Z",
+  "finished_at": "2026-12-02T05:15:04.825197Z",
   "completed": true,
   "termination_reason": "max_pages",
   "stats": {
     "pages_seen": 300,
     "assets_queued": 1730,
-    "elapsed_seconds": 93.62245798110962,
+    "elapsed_seconds": 124.72400188446045,
     "pages_cached": 0,
-    "assets_cached": 1620,
+    "assets_cached": 1626,
     "pages_written": 300,
-    "assets_written": 108,
+    "assets_written": 102,
     "errors": 2
   },
   "pages": [
@@ -5077,6 +5077,19 @@
       "depth": 0
     },
     {
+      "url": "https://sarkariresult.com.cm/bcece-admission-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/bcece-online-mop-up-counselling-2025/",
       "local_path": "bcece-online-mop-up-counselling-2025/index.html",
       "status": "downloaded",
@@ -7551,19 +7564,6 @@
       "depth": 0
     },
     {
-      "url": "https://sarkariresult.com.cm/bihar-shsb-cho-recruitment-2024/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
       "url": "https://sarkariresult.com.cm/bihar-stet-2024-online-form-re-open/",
       "local_path": null,
       "status": "skipped",
@@ -9854,6 +9854,19 @@
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
       ],
       "depth": 0
+    },
+    {
+      "url": "https://sarkariresult.com.cm/bpsc-ageqd-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
     },
     {
       "url": "https://sarkariresult.com.cm/bpsc-agriculture-various-post-2026/",
@@ -12193,19 +12206,6 @@
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
       ],
       "depth": 0
-    },
-    {
-      "url": "https://sarkariresult.com.cm/cgpsc-adpo-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
     },
     {
       "url": "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/",
@@ -17150,7 +17150,7 @@
         },
         {
           "level": 2,
-          "text": "Exim Bank Management Trainee, Manager Online Form 2026 – Start"
+          "text": "Exim Bank Management Trainee, Manager Online Form 2026"
         },
         {
           "level": 3,
@@ -17630,19 +17630,6 @@
     },
     {
       "url": "https://sarkariresult.com.cm/haryana-hpsc-hcs-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
-      "url": "https://sarkariresult.com.cm/haryana-hpsc-technical-lecturer-recruitment-2024/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -20593,19 +20580,6 @@
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
       ],
       "depth": 0
-    },
-    {
-      "url": "https://sarkariresult.com.cm/indian-navy-agniveer-ssr-mr-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
     },
     {
       "url": "https://sarkariresult.com.cm/indian-navy-civilian-incet-01-2025/",
@@ -25177,19 +25151,6 @@
       "depth": 0
     },
     {
-      "url": "https://sarkariresult.com.cm/mppsc-assistant-town-planner-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
       "url": "https://sarkariresult.com.cm/mppsc-food-safety-officer-fso-recruitment-2025/",
       "local_path": "mppsc-food-safety-officer-fso-recruitment-2025/index.html",
       "status": "downloaded",
@@ -27368,19 +27329,6 @@
     },
     {
       "url": "https://sarkariresult.com.cm/nta-csir-ugc-net-june-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
-      "url": "https://sarkariresult.com.cm/nta-exam-calendar-2026-27/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -32154,6 +32102,19 @@
       "depth": 1
     },
     {
+      "url": "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/rbi-officer-grade-b-2026/",
       "local_path": null,
       "status": "skipped",
@@ -32334,7 +32295,7 @@
       "depth": 0
     },
     {
-      "url": "https://sarkariresult.com.cm/reet-recruitment-2024/",
+      "url": "https://sarkariresult.com.cm/rcfl-management-trainee-2026/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -32714,7 +32675,7 @@
       "depth": 1
     },
     {
-      "url": "https://sarkariresult.com.cm/rpsc-factories-boiler-inspector-2025/",
+      "url": "https://sarkariresult.com.cm/rpsc-deputy-jailor-result-2025/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -33113,15 +33074,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "RPSC School Lecturer (Special) Exam City / Admit Card 2026",
+      "title": "RPSC School Lecturer (Special) Exam City Details 2026 Out",
       "headings": [
         {
           "level": 1,
-          "text": "RPSC School Lecturer (Special) Exam City / Admit Card Date 2026"
+          "text": "RPSC School Lecturer (Special) Exam City Details 2026"
         },
         {
           "level": 2,
-          "text": "RPSC School Lecturer (Special) Exam City / Admit Card Date 2026"
+          "text": "RPSC School Lecturer (Special) Exam City Details 2026"
         },
         {
           "level": 3,
@@ -34324,15 +34285,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "RRB NTPC Graduate Level Online Application Status 2026",
+      "title": "RRB NTPC Graduate Level Exam Date 2026",
       "headings": [
         {
           "level": 1,
-          "text": "RRB NTPC Graduate Level Online Application Status 2026"
+          "text": "RRB NTPC Graduate Level Exam Date 2026"
         },
         {
           "level": 2,
-          "text": "RRB NTPC Graduate Level Online Application Status 2026"
+          "text": "RRB NTPC Graduate Level Exam Date 2026"
         },
         {
           "level": 3,
@@ -34361,6 +34322,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Check Exam Date Notice"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -35173,7 +35142,7 @@
         },
         {
           "level": 2,
-          "text": "Railway RRC CR Apprentice Online Form 2026 (2861 Posts)"
+          "text": "Railway RRC CR Apprentice Online Form 2026 (2861 Posts) – Last Date Today"
         },
         {
           "level": 3,
@@ -35490,19 +35459,6 @@
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
       ],
       "depth": 0
-    },
-    {
-      "url": "https://sarkariresult.com.cm/rrc-nfr-apprentice-recruitment-2024/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
     },
     {
       "url": "https://sarkariresult.com.cm/rrc-nwr-apprentice-2026/",
@@ -38097,6 +38053,19 @@
       "depth": 0
     },
     {
+      "url": "https://sarkariresult.com.cm/sbi-sco-rajbhasha-adhikari-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/sbi-specialist-officer-sco-2026/",
       "local_path": "sbi-specialist-officer-sco-2026/index.html",
       "status": "downloaded",
@@ -38432,7 +38401,7 @@
         },
         {
           "level": 2,
-          "text": "Semi Conductor SCL Various Post Online Form 2026 – Last Date Today"
+          "text": "Semi Conductor SCL Various Post Online Form 2026"
         },
         {
           "level": 3,
@@ -40548,19 +40517,6 @@
       "depth": 1
     },
     {
-      "url": "https://sarkariresult.com.cm/ssc-delhi-police-hc-ministerial-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
       "url": "https://sarkariresult.com.cm/ssc-exam-calendar-2026-27/",
       "local_path": null,
       "status": "skipped",
@@ -42509,6 +42465,19 @@
       "depth": 1
     },
     {
+      "url": "https://sarkariresult.com.cm/uksssc-draughtsman-other-post-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/uksssc-group-c-2026/",
       "local_path": "uksssc-group-c-2026/index.html",
       "status": "downloaded",
@@ -43537,6 +43506,19 @@
     },
     {
       "url": "https://sarkariresult.com.cm/up-ayodhya-ecce-educator-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
+      "url": "https://sarkariresult.com.cm/up-ayodhya-ecce-educator-form-2026/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -47743,6 +47725,19 @@
       "depth": 0
     },
     {
+      "url": "https://sarkariresult.com.cm/up-polytechnic-jeecup-2027/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/up-polytechnic-jeecup-online-counseling-2025/",
       "local_path": "up-polytechnic-jeecup-online-counseling-2025/index.html",
       "status": "downloaded",
@@ -49192,6 +49187,19 @@
       "depth": 1
     },
     {
+      "url": "https://sarkariresult.com.cm/up-varanasi-ecce-educator-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/upbocw-computer-operator-2026-2/",
       "local_path": null,
       "status": "skipped",
@@ -50043,7 +50051,7 @@
         },
         {
           "level": 2,
-          "text": "UPESSC UP Primary Teacher Admit Card 2026 – Out"
+          "text": "UPESSC UP Primary Teacher Admit Card 2026"
         },
         {
           "level": 3,
@@ -50257,7 +50265,7 @@
         },
         {
           "level": 2,
-          "text": "UPESSC UP TGT Correction / Edit Form 2026 – Last Date Today"
+          "text": "UPESSC UP TGT Correction / Edit Form 2026"
         },
         {
           "level": 3,
@@ -50350,6 +50358,7 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-23T202618.789-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-23T202618.789.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -50649,6 +50658,19 @@
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
       ],
       "depth": 0
+    },
+    {
+      "url": "https://sarkariresult.com.cm/uppsc-computer-assistant-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
     },
     {
       "url": "https://sarkariresult.com.cm/uppsc-lt-grade-assistant-teacher-2026/",
@@ -51146,15 +51168,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "UPPSC Pre Exam City Details 2026 | Sarkari Result",
+      "title": "UPPSC Pre Admit Card 2026 | Sarkari Result",
       "headings": [
         {
           "level": 1,
-          "text": "UPPSC Pre Exam City Details 2026"
+          "text": "UPPSC Pre Admit Card 2026"
         },
         {
           "level": 2,
-          "text": "UPPSC Pre Exam City Details 2026"
+          "text": "UPPSC Pre Admit Card 2026"
         },
         {
           "level": 3,
@@ -53130,6 +53152,19 @@
       "depth": 0
     },
     {
+      "url": "https://sarkariresult.com.cm/upsc-cms-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/upsc-engineering-services-pre-2027/",
       "local_path": "upsc-engineering-services-pre-2027/index.html",
       "status": "downloaded",
@@ -54766,15 +54801,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "UPSSSC Auditor / Assistant Accountant Eligibility Result 2026",
+      "title": "UPSSSC Auditor / Assistant Accountant Mains Exam Fee Payment 2026",
       "headings": [
         {
           "level": 1,
-          "text": "UPSSSC Auditor / Assistant Accountant Eligibility Result 2026"
+          "text": "UPSSSC Auditor / Assistant Accountant Mains Exam Fee Payment 2026"
         },
         {
           "level": 2,
-          "text": "UPSSSC Auditor / Assistant Accountant Eligibility Result 2026"
+          "text": "UPSSSC Auditor / Assistant Accountant Mains Exam Fee Payment 2026"
         },
         {
           "level": 3,
@@ -54803,6 +54838,22 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Online Fee Payment Link"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
+        },
+        {
+          "level": 5,
+          "text": "Check Mains Exam Fee Payment Notice"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -55229,15 +55280,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "UPSSSC Computer Operator Eligibility Result 2026 | Sarkari Result",
+      "title": "UPSSSC Computer Operator Mains Exam Fee Payment 2026",
       "headings": [
         {
           "level": 1,
-          "text": "UPSSSC Computer Operator Eligibility Result 2026"
+          "text": "UPSSSC Computer Operator Mains Exam Fee Payment 2026"
         },
         {
           "level": 2,
-          "text": "UPSSSC Computer Operator Eligibility Result 2026"
+          "text": "UPSSSC Computer Operator Mains Exam Fee Payment 2026"
         },
         {
           "level": 3,
@@ -55266,6 +55317,22 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Online Fee Payment Link"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
+        },
+        {
+          "level": 5,
+          "text": "Check Mains Exam Fee Payment Notice"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -56006,15 +56073,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "UPSSSC Inter (12th) Level Recruitment 2026 | Sarkari Result",
+      "title": "UPSSSC Inter (12th) Level Correction / Edit Form 2026",
       "headings": [
         {
           "level": 1,
-          "text": "UPSSSC Inter (12th) Level Recruitment 2026"
+          "text": "UPSSSC Inter (12th) Level Correction / Edit Form 2026"
         },
         {
           "level": 2,
-          "text": "UPSSSC Inter (12th) Level Online Form 2026 (1784 Posts)"
+          "text": "UPSSSC Inter (12th) Level Correction / Edit Form 2026 (1784 Posts)"
         },
         {
           "level": 3,
@@ -56043,6 +56110,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Online Correction Link"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -56099,6 +56174,7 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-16T162003.304-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-16T162003.304.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -57299,15 +57375,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "UPSSSC Livestock Extension Officer Eligibility Result 2026",
+      "title": "UPSSSC Livestock Extension Officer Mains Exam Fee Payment 2026",
       "headings": [
         {
           "level": 1,
-          "text": "UPSSSC Livestock Extension Officer Eligibility Result 2026"
+          "text": "UPSSSC Livestock Extension Officer Mains Exam Fee Payment 2026"
         },
         {
           "level": 2,
-          "text": "UPSSSC Livestock Extension Officer Eligibility Result 2026"
+          "text": "UPSSSC Livestock Extension Officer Mains Exam Fee Payment 2026"
         },
         {
           "level": 3,
@@ -57336,6 +57412,22 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Online Fee Payment Link"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
+        },
+        {
+          "level": 5,
+          "text": "Check Mains Exam Fee Payment Notice"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -57985,6 +58077,19 @@
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
       ],
       "depth": 0
+    },
+    {
+      "url": "https://sarkariresult.com.cm/upsssc-nakshanavish-and-manchitrak-2023-eligibility-result/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
     },
     {
       "url": "https://sarkariresult.com.cm/upsssc-otr-2026/",
@@ -58769,15 +58874,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "UPSSSC Veterinary Pharmacist Eligibility Result 2026 | Sarkari Result",
+      "title": "UPSSSC Veterinary Pharmacist Mains Exam Fee Payment 2026",
       "headings": [
         {
           "level": 1,
-          "text": "UPSSSC Veterinary Pharmacist Eligibility Result 2026"
+          "text": "UPSSSC Veterinary Pharmacist Mains Exam Fee Payment 2026"
         },
         {
           "level": 2,
-          "text": "UPSSSC Veterinary Pharmacist Eligibility Result 2026"
+          "text": "UPSSSC Veterinary Pharmacist Mains Exam Fee Payment 2026"
         },
         {
           "level": 3,
@@ -58806,6 +58911,22 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Online Fee Payment Link"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
+        },
+        {
+          "level": 5,
+          "text": "Check Mains Exam Fee Payment Notice"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -58952,15 +59073,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "UPSSSC Vidhan Bhawan Guard / Fire Guard Eligibility Result 2026",
+      "title": "UPSSSC Vidhan Bhawan Guard / Fire Guard Mains Exam Fee Payment 2026",
       "headings": [
         {
           "level": 1,
-          "text": "UPSSSC Vidhan Bhawan Guard / Fire Guard Eligibility Result 2026"
+          "text": "UPSSSC Vidhan Bhawan Guard / Fire Guard Mains Exam Fee Payment 2026"
         },
         {
           "level": 2,
-          "text": "UPSSSC Vidhan Bhawan Guard / Fire Guard Eligibility Result 2026"
+          "text": "UPSSSC Vidhan Bhawan Guard / Fire Guard Mains Exam Fee Payment 2026"
         },
         {
           "level": 3,
@@ -58989,6 +59110,22 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Online Fee Payment Link"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
+        },
+        {
+          "level": 5,
+          "text": "Check Mains Exam Fee Payment Notice"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -63934,18 +64071,18 @@
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
@@ -73412,36 +73549,36 @@
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319-300x169.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319-300x169.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319-768x432.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319-768x432.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-11-30T162052.319.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
