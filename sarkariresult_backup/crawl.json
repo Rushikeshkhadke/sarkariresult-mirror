@@ -8,18 +8,18 @@
   "start_urls": [
     "https://sarkariresult.com.cm/"
   ],
-  "started_at": "2026-12-12T23:29:58.951573Z",
-  "finished_at": "2026-12-12T23:32:03.155081Z",
+  "started_at": "2026-12-13T23:20:09.869423Z",
+  "finished_at": "2026-12-13T23:21:56.722866Z",
   "completed": true,
   "termination_reason": "max_pages",
   "stats": {
     "pages_seen": 300,
     "assets_queued": 1892,
-    "elapsed_seconds": 123.74364495277405,
+    "elapsed_seconds": 106.44905424118042,
     "pages_cached": 0,
-    "assets_cached": 1787,
+    "assets_cached": 1788,
     "pages_written": 300,
-    "assets_written": 103,
+    "assets_written": 102,
     "errors": 2
   },
   "pages": [
@@ -4857,7 +4857,6 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-09-28T173945.687-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-09-28T173945.687.jpg",
         "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Assam-Rifles-Tradesman-2026-New-Short-Notice.pdf.png",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
@@ -16456,7 +16455,7 @@
         },
         {
           "level": 2,
-          "text": "ECIL Graduates / Diploma Apprentices Online Form 2026"
+          "text": "ECIL Graduates / Diploma Apprentices Online Form 2026 – Last Date Today"
         },
         {
           "level": 3,
@@ -40700,7 +40699,7 @@
         },
         {
           "level": 2,
-          "text": "UKPSC Lower PCS Correction / Edit Form 2026 – Last Date Today"
+          "text": "UKPSC Lower PCS Correction / Edit Form 2026"
         },
         {
           "level": 3,
@@ -40793,7 +40792,6 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-06T171705.991-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-06T171705.991.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -48898,7 +48896,6 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-04T130630.807-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-04T130630.807.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -75234,9 +75231,9 @@
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-12T174606.165.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-12T174606.165.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
