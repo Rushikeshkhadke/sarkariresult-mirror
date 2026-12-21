@@ -8,18 +8,18 @@
   "start_urls": [
     "https://sarkariresult.com.cm/"
   ],
-  "started_at": "2026-12-20T13:56:13.482824Z",
-  "finished_at": "2026-12-20T13:58:43.785536Z",
+  "started_at": "2026-12-21T17:24:27.382201Z",
+  "finished_at": "2026-12-21T17:26:49.259635Z",
   "completed": true,
   "termination_reason": "max_pages",
   "stats": {
     "pages_seen": 300,
-    "assets_queued": 1973,
-    "elapsed_seconds": 149.53128337860107,
+    "assets_queued": 1991,
+    "elapsed_seconds": 141.34920144081116,
     "pages_cached": 0,
     "assets_cached": 1869,
     "pages_written": 300,
-    "assets_written": 102,
+    "assets_written": 120,
     "errors": 2
   },
   "pages": [
@@ -4648,7 +4648,7 @@
         },
         {
           "level": 2,
-          "text": "ASRB ICAR Technical Assistant Online Form 2026 – Last Date Extended"
+          "text": "ASRB ICAR Technical Assistant Online Form 2026"
         },
         {
           "level": 3,
@@ -13138,7 +13138,7 @@
         },
         {
           "level": 2,
-          "text": "Coconut Development Board Various Post Online Form 2026"
+          "text": "Coconut Development Board Various Post Online Form 2026 – Last Date Today"
         },
         {
           "level": 3,
@@ -16708,7 +16708,7 @@
         },
         {
           "level": 2,
-          "text": "Exim Bank Management Trainee, Manager Online Form 2026 – Last Date Today"
+          "text": "Exim Bank Management Trainee, Manager Online Form 2026"
         },
         {
           "level": 3,
@@ -17363,7 +17363,7 @@
         },
         {
           "level": 2,
-          "text": "Haryana HTET Admit Card 2026 – Out"
+          "text": "Haryana HTET Admit Card 2026"
         },
         {
           "level": 3,
@@ -18903,15 +18903,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "IIM CAT Answer Key 2026 Out",
+      "title": "IIM CAT Final Answer Key 2026 Out",
       "headings": [
         {
           "level": 1,
-          "text": "IIM CAT Answer Key 2026"
+          "text": "IIM CAT Final Answer Key 2026"
         },
         {
           "level": 2,
-          "text": "IIM CAT 2026 Answer Key – Out"
+          "text": "IIM CAT 2026 Final Answer Key – Out"
         },
         {
           "level": 3,
@@ -18940,6 +18940,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Download Final Answer Key"
+        },
+        {
+          "level": 5,
+          "text": "Check Final Answer Key Notice"
         },
         {
           "level": 5,
@@ -20802,19 +20810,6 @@
     },
     {
       "url": "https://sarkariresult.com.cm/iocl-junior-engineer-officer-recruitment-2025/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
-      "url": "https://sarkariresult.com.cm/iocl-panipath-refinary-apprentice-2026/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -25150,6 +25145,19 @@
       "depth": 0
     },
     {
+      "url": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/national-bank-ncbl-clerk-recruitment-2024/",
       "local_path": "national-bank-ncbl-clerk-recruitment-2024/index.html",
       "status": "downloaded",
@@ -28867,15 +28875,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "Railway ICF Apprentice Recruitment 2026 | Apply Online",
+      "title": "Railway ICF Apprentice Result 2026 Out",
       "headings": [
         {
           "level": 1,
-          "text": "Railway ICF Apprentice Recruitment 2026"
+          "text": "Railway ICF Apprentice Result 2026"
         },
         {
           "level": 2,
-          "text": "Railway ICF Apprentice Online Form 2026"
+          "text": "Railway ICF Apprentice Result 2026"
         },
         {
           "level": 3,
@@ -28904,6 +28912,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Download Result"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -28951,8 +28967,8 @@
         }
       ],
       "assets": [
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-08-11T122532.575-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-08-11T122532.575.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -29014,10 +29030,10 @@
         "https://sarkariresult.com.cm/wp-content/themes/generatepress/assets/js/menu.min.js?ver=3.6.1",
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-150x150.png",
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-300x300.png",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-08-11T122532.575-1024x576.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-08-11T122532.575-300x169.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-08-11T122532.575-768x432.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/08/Official-Sarkari-Result-Since-2009-2026-08-11T122532.575.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-1024x576.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-300x169.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-768x432.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208.jpg",
         "https://sarkariresult.com.cm/wp-content/uploads/2026/09/sarkari-result-logo-add-us-on-google.gif",
         "https://sarkariresult.com.cm/wp-includes/js/comment-reply.min.js?ver=7.2",
         "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
@@ -31972,15 +31988,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "RPSC RAS Pre Answer Key 2026 Out",
+      "title": "RPSC RAS Pre Result 2026 Out",
       "headings": [
         {
           "level": 1,
-          "text": "RPSC RAS Pre Answer Key 2026"
+          "text": "RPSC RAS Pre Result 2026"
         },
         {
           "level": 2,
-          "text": "RPSC RAS Pre Answer Key 2026"
+          "text": "RPSC RAS Pre Result 2026 – Out"
         },
         {
           "level": 3,
@@ -32009,6 +32025,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Download Pre Result"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -32853,15 +32877,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "RRB Junior Engineer JE Answer Key 2026",
+      "title": "RRB Junior Engineer JE CBT-I Result 2026 Out",
       "headings": [
         {
           "level": 1,
-          "text": "RRB Junior Engineer JE Answer Key 2026"
+          "text": "RRB Junior Engineer JE CBT-I Result 2026"
         },
         {
           "level": 2,
-          "text": "RRB Junior Engineer JE Answer Key 2026"
+          "text": "RRB Junior Engineer JE CBT-I Result 2026 – Out"
         },
         {
           "level": 3,
@@ -32890,6 +32914,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Download Score Card"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -33026,8 +33058,8 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/07/RRB-JE-Short-Notice-PDF.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-09-16T125001.631-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-09-16T125001.631.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -33089,11 +33121,11 @@
         "https://sarkariresult.com.cm/wp-content/themes/generatepress/assets/js/menu.min.js?ver=3.6.1",
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-150x150.png",
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-300x300.png",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-09-16T125001.631-1024x576.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-09-16T125001.631-300x169.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-09-16T125001.631-768x432.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-09-16T125001.631.jpg",
         "https://sarkariresult.com.cm/wp-content/uploads/2026/09/sarkari-result-logo-add-us-on-google.gif",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-1024x576.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-300x169.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-768x432.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222.jpg",
         "https://sarkariresult.com.cm/wp-includes/js/comment-reply.min.js?ver=7.2",
         "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
@@ -33347,7 +33379,7 @@
         },
         {
           "level": 2,
-          "text": "RRB NTPC Graduate Level Admit Card 2026 – Out"
+          "text": "RRB NTPC Graduate Level Admit Card 2026"
         },
         {
           "level": 3,
@@ -37082,19 +37114,6 @@
       "depth": 0
     },
     {
-      "url": "https://sarkariresult.com.cm/sbi-sco-rajbhasha-adhikari-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
       "url": "https://sarkariresult.com.cm/sbi-specialist-officer-sco-2026/",
       "local_path": "sbi-specialist-officer-sco-2026/index.html",
       "status": "downloaded",
@@ -37560,15 +37579,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "SIDBI Bank Grade A & B Recruitment 2026 | Sarkari Result",
+      "title": "SIDBI Assistant Manager Admit Card 2026 Out",
       "headings": [
         {
           "level": 1,
-          "text": "SIDBI Bank Grade A & B Recruitment 2026"
+          "text": "SIDBI Assistant Manager Admit Card 2026"
         },
         {
           "level": 2,
-          "text": "SIDBI Bank Grade A & B Online Form 2026"
+          "text": "SIDBI Assistant Manager Admit Card 2026"
         },
         {
           "level": 3,
@@ -37597,6 +37616,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Download Admit Card"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -37644,8 +37671,8 @@
         }
       ],
       "assets": [
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-21T123358.982-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-21T123358.982.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -37708,10 +37735,10 @@
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-150x150.png",
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-300x300.png",
         "https://sarkariresult.com.cm/wp-content/uploads/2026/09/sarkari-result-logo-add-us-on-google.gif",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-21T123358.982-1024x576.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-21T123358.982-300x169.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-21T123358.982-768x432.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-21T123358.982.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-1024x576.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-300x169.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-768x432.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386.jpg",
         "https://sarkariresult.com.cm/wp-includes/js/comment-reply.min.js?ver=7.2",
         "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
@@ -39471,6 +39498,19 @@
     },
     {
       "url": "https://sarkariresult.com.cm/ssc-cpo-si-paper-ii-answer-key-2024/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
+      "url": "https://sarkariresult.com.cm/ssc-delhi-police-constable-executive-2026/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -49125,15 +49165,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "UPESSC UP TGT Exam City Details 2026",
+      "title": "UPESSC UP TGT Admit Card 2026",
       "headings": [
         {
           "level": 1,
-          "text": "UPESSC UP TGT Exam City Details 2026"
+          "text": "UPESSC UP TGT Admit Card 2026"
         },
         {
           "level": 2,
-          "text": "UPESSC UP TGT Exam City Details 2026"
+          "text": "UPESSC UP TGT Admit Card 2026"
         },
         {
           "level": 3,
@@ -49162,6 +49202,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Download Admit Card"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -49298,19 +49346,6 @@
       "depth": 0
     },
     {
-      "url": "https://sarkariresult.com.cm/uppsc-2025/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
       "url": "https://sarkariresult.com.cm/uppsc-architectural-assistant-2026/",
       "local_path": null,
       "status": "skipped",
@@ -49352,7 +49387,7 @@
         },
         {
           "level": 2,
-          "text": "UPPSC Civil Judge PCS J Online Form 2026"
+          "text": "UPPSC Civil Judge PCS J Online Form 2026 – Last Date Today"
         },
         {
           "level": 3,
@@ -49445,7 +49480,6 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-20T112155.227-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-20T112155.227.jpg",
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/UPPSC-Civil-Judge-2026-Short-Notice.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
@@ -61861,6 +61895,24 @@
       "errors": []
     },
     {
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-1024x576.jpg",
+      "local_path": "wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-1024x576.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208.jpg",
+      "local_path": "wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/RRB-NTPC-Graduate-Level-Short-Notice-2026.webp",
       "local_path": "wp-content/uploads/2026/09/RRB-NTPC-Graduate-Level-Short-Notice-2026.webp",
       "status": "cached",
@@ -64210,6 +64262,24 @@
       "errors": []
     },
     {
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-1024x576.jpg",
+      "local_path": "wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-1024x576.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222.jpg",
+      "local_path": "wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Rajasthan-State-Eligibility-Test-SET-Final-Answer-Key-Result-2026.jpg",
       "local_path": "wp-content/uploads/2026/11/Rajasthan-State-Eligibility-Test-SET-Final-Answer-Key-Result-2026.jpg",
       "status": "cached",
@@ -64521,6 +64591,24 @@
       "status": "cached",
       "status_code": 304,
       "content_type": null,
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-1024x576.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-1024x576.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
       "reason": null,
       "errors": []
     },
@@ -71294,6 +71382,42 @@
       "errors": []
     },
     {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-1024x576.jpg",
+      "local_path": "wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-1024x576.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-300x169.jpg",
+      "local_path": "wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-300x169.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-768x432.jpg",
+      "local_path": "wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208-768x432.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208.jpg",
+      "local_path": "wp-content/uploads/2026/09/Official-Sarkari-Result-Since-2009-2026-12-21T114947.208.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/09/sarkari-result-logo-add-us-on-google.gif",
       "local_path": "wp-content/uploads/2026/09/sarkari-result-logo-add-us-on-google.gif",
       "status": "cached",
@@ -75794,6 +75918,42 @@
       "errors": []
     },
     {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-1024x576.jpg",
+      "local_path": "wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-1024x576.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-300x169.jpg",
+      "local_path": "wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-300x169.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-768x432.jpg",
+      "local_path": "wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222-768x432.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222.jpg",
+      "local_path": "wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-12-21T173121.222.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/11/Rajasthan-State-Eligibility-Test-SET-Final-Answer-Key-Result-2026-300x169.jpg",
       "local_path": "wp-content/uploads/2026/11/Rajasthan-State-Eligibility-Test-SET-Final-Answer-Key-Result-2026-300x169.jpg",
       "status": "cached",
@@ -76411,6 +76571,42 @@
       "status": "cached",
       "status_code": 304,
       "content_type": null,
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-1024x576.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-1024x576.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-300x169.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-300x169.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-768x432.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386-768x432.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-21T120852.386.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
       "reason": null,
       "errors": []
     },
