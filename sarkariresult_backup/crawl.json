@@ -8,18 +8,18 @@
   "start_urls": [
     "https://sarkariresult.com.cm/"
   ],
-  "started_at": "2026-12-24T15:14:55.511919Z",
-  "finished_at": "2026-12-24T15:18:44.433240Z",
+  "started_at": "2026-12-25T15:21:07.170444Z",
+  "finished_at": "2026-12-25T15:24:13.860221Z",
   "completed": true,
   "termination_reason": "max_pages",
   "stats": {
     "pages_seen": 300,
-    "assets_queued": 2043,
-    "elapsed_seconds": 228.51744985580444,
+    "assets_queued": 2048,
+    "elapsed_seconds": 186.34383010864258,
     "pages_cached": 0,
-    "assets_cached": 1912,
+    "assets_cached": 1939,
     "pages_written": 300,
-    "assets_written": 129,
+    "assets_written": 107,
     "errors": 2
   },
   "pages": [
@@ -3673,7 +3673,7 @@
         },
         {
           "level": 2,
-          "text": "Allahabad HC Private Secretary Gr-I Stage-II Exam City Details 2026 – Out"
+          "text": "Allahabad HC Private Secretary Gr-I Stage-II Exam City Details 2026"
         },
         {
           "level": 3,
@@ -10379,6 +10379,19 @@
       "depth": 1
     },
     {
+      "url": "https://sarkariresult.com.cm/bpsc-project-manager-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/bpsc-school-teacher-tre-4-0-2026/",
       "local_path": "bpsc-school-teacher-tre-4-0-2026/index.html",
       "status": "downloaded",
@@ -14210,6 +14223,19 @@
       "depth": 0
     },
     {
+      "url": "https://sarkariresult.com.cm/ctet-2018-answer-key/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/ctet-september-2026/",
       "local_path": "ctet-september-2026/index.html",
       "status": "downloaded",
@@ -15075,7 +15101,7 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "Delhi High Court PA Typing Test Admit Card 2026",
+      "title": "Delhi High Court SPA Typing Test Result 2026",
       "headings": [
         {
           "level": 1,
@@ -15207,7 +15233,8 @@
         }
       ],
       "assets": [
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-28T140435.160-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -15269,10 +15296,9 @@
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-150x150.png",
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-300x300.png",
         "https://sarkariresult.com.cm/wp-content/uploads/2026/09/sarkari-result-logo-add-us-on-google.gif",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-28T140435.160-1024x576.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-28T140435.160-300x169.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-28T140435.160-768x432.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-28T140435.160.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-300x169.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-768x432.jpg",
         "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg",
         "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
@@ -17973,11 +17999,11 @@
       "headings": [
         {
           "level": 1,
-          "text": "IBPS CRP PO MT XVI Interview Letter 2026"
+          "text": "IBPS CRP PO MT XVI Vacancy Increase 2026"
         },
         {
           "level": 2,
-          "text": "IBPS CRP PO MT XVI Interview Letter 2026"
+          "text": "IBPS CRP PO MT XVI Vacancy Increase 2026"
         },
         {
           "level": 3,
@@ -18006,6 +18032,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Check Vacancy Increase Notice"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -18507,11 +18541,11 @@
       "headings": [
         {
           "level": 1,
-          "text": "IBPS SO XVI Mains Score Card 2026"
+          "text": "IBPS SO XVI Vacancy Increase 2026"
         },
         {
           "level": 2,
-          "text": "IBPS SO XVI Mains Score Card 2026"
+          "text": "IBPS SO XVI Vacancy Increase 2026"
         },
         {
           "level": 3,
@@ -18540,6 +18574,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Check Vacancy Increase Notice"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -19632,6 +19674,32 @@
       "depth": 1
     },
     {
+      "url": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-men-oct27/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
+      "url": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/indian-bank-apprentice-recruitment-2025/",
       "local_path": null,
       "status": "skipped",
@@ -20220,6 +20288,19 @@
     },
     {
       "url": "https://sarkariresult.com.cm/indian-navy-civilian-incet-01-2025/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
+      "url": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -20835,6 +20916,19 @@
     },
     {
       "url": "https://sarkariresult.com.cm/iocl-junior-engineer-officer-recruitment-2025/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
+      "url": "https://sarkariresult.com.cm/ippb-ja-am-2027/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -22131,6 +22225,19 @@
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
       ],
       "depth": 0
+    },
+    {
+      "url": "https://sarkariresult.com.cm/kvs-class-1-2027/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
     },
     {
       "url": "https://sarkariresult.com.cm/kvs-nvs-teaching-non-teaching-2026/",
@@ -24791,6 +24898,19 @@
       "depth": 1
     },
     {
+      "url": "https://sarkariresult.com.cm/mppsc-pre-2027/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/mppsc-ses-2026/",
       "local_path": null,
       "status": "skipped",
@@ -26426,7 +26546,7 @@
         },
         {
           "level": 2,
-          "text": "NTA CMAT 2027 Online Form – Last Date Today"
+          "text": "NTA CMAT 2027 Online Form"
         },
         {
           "level": 3,
@@ -31360,19 +31480,6 @@
     },
     {
       "url": "https://sarkariresult.com.cm/rbi-bank-office-attendant-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
-      "url": "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -49349,15 +49456,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "UPESSC UP TGT Admit Card 2026",
+      "title": "UPESSC UP TGT Answer Key 2026",
       "headings": [
         {
           "level": 1,
-          "text": "UPESSC UP TGT Admit Card 2026"
+          "text": "UPESSC UP TGT Answer Key 2026"
         },
         {
           "level": 2,
-          "text": "UPESSC UP TGT Admit Card 2026"
+          "text": "UPESSC UP TGT Answer Key 2026"
         },
         {
           "level": 3,
@@ -49386,6 +49493,14 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Download Answer Key"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -51748,7 +51863,7 @@
         },
         {
           "level": 2,
-          "text": "UPSC CDS-I Online Form 2027 – Last Date Today"
+          "text": "UPSC CDS-I Online Form 2027"
         },
         {
           "level": 3,
@@ -53134,19 +53249,6 @@
       "depth": 0
     },
     {
-      "url": "https://sarkariresult.com.cm/upsc-nda-2-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
       "url": "https://sarkariresult.com.cm/upsc-nda-na-i-2026/",
       "local_path": "upsc-nda-na-i-2026/index.html",
       "status": "downloaded",
@@ -53384,7 +53486,7 @@
         },
         {
           "level": 2,
-          "text": "UPSC NDA / NA-I Online Form 2027 – Last Date Today"
+          "text": "UPSC NDA / NA-I Online Form 2027"
         },
         {
           "level": 3,
@@ -53551,7 +53653,7 @@
         },
         {
           "level": 2,
-          "text": "UPSC Principal, Vice Principal Admit Card 2026 – Out"
+          "text": "UPSC Principal, Vice Principal Admit Card 2026"
         },
         {
           "level": 3,
@@ -53733,7 +53835,46 @@
       "depth": 0
     },
     {
+      "url": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
+      "url": "https://sarkariresult.com.cm/upsrtc-ghaziabad-bus-conductor-2027/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/upsrtc-gonda-bahraich-balrampur-bus-conductor-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
+      "url": "https://sarkariresult.com.cm/upsrtc-meerut-bus-conductor-2027/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -63292,18 +63433,18 @@
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
@@ -65038,42 +65179,60 @@
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036-1024x576.jpg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036.jpg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg",
       "status": "downloaded",
       "status_code": 200,
       "content_type": "image/jpeg",
@@ -65081,8 +65240,8 @@
       "errors": []
     },
     {
-      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036.jpg",
-      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036.jpg",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg",
       "status": "downloaded",
       "status_code": 200,
       "content_type": "image/jpeg",
@@ -65092,18 +65251,18 @@
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/UPTET-February-2027-Date-Extend-Notice.png",
       "local_path": "wp-content/uploads/2026/12/UPTET-February-2027-Date-Extend-Notice.png",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/png",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Vacancy-Increase-Notice.webp",
       "local_path": "wp-content/uploads/2026/12/Vacancy-Increase-Notice.webp",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/webp",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
@@ -73868,36 +74027,36 @@
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747-300x169.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747-300x169.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747-768x432.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747-768x432.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747.jpg",
       "local_path": "wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-12-24T121343.747.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
@@ -77288,96 +77447,114 @@
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539-300x169.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539-300x169.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539-768x432.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539-768x432.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-23T161337.539.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618-300x169.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618-300x169.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618-768x432.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618-768x432.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T110119.618.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036-1024x576.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036-1024x576.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036-300x169.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036-300x169.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036-768x432.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036-768x432.jpg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036.jpg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg",
       "status": "downloaded",
       "status_code": 200,
       "content_type": "image/jpeg",
@@ -77385,8 +77562,17 @@
       "errors": []
     },
     {
-      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036.jpg",
-      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036.jpg",
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-300x169.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-300x169.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-768x432.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-768x432.jpg",
       "status": "downloaded",
       "status_code": 200,
       "content_type": "image/jpeg",
@@ -77396,9 +77582,9 @@
     {
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg",
       "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg",
-      "status": "downloaded",
-      "status_code": 200,
-      "content_type": "image/jpeg",
+      "status": "cached",
+      "status_code": 304,
+      "content_type": null,
       "reason": null,
       "errors": []
     },

@@ -7696,6 +7696,26 @@
       "status_code": 200,
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036.jpg"
     },
+    "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg": {
+      "assets": null,
+      "etag": "\"6b2d0a17-1c02f\"",
+      "kind": "asset",
+      "last_modified": "Thu, 24 Dec 2026 12:03:35 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg",
+      "static_html": false,
+      "status_code": 200,
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg"
+    },
+    "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg": {
+      "assets": null,
+      "etag": "\"6b2d0a17-1eb90\"",
+      "kind": "asset",
+      "last_modified": "Thu, 24 Dec 2026 12:03:35 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg",
+      "static_html": false,
+      "status_code": 200,
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg"
+    },
     "http://sarkariresult.com.cm/wp-content/uploads/2026/12/UPTET-February-2027-Date-Extend-Notice.png": {
       "assets": null,
       "etag": "\"6b2c003c-7e2a7\"",
@@ -13908,7 +13928,8 @@
     },
     "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/": {
       "assets": [
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-28T140435.160-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -13970,10 +13991,9 @@
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-150x150.png",
         "https://sarkariresult.com.cm/wp-content/uploads/2025/06/512px512px-300x300.png",
         "https://sarkariresult.com.cm/wp-content/uploads/2026/09/sarkari-result-logo-add-us-on-google.gif",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-28T140435.160-1024x576.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-28T140435.160-300x169.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-28T140435.160-768x432.jpg",
-        "https://sarkariresult.com.cm/wp-content/uploads/2026/10/Official-Sarkari-Result-Since-2009-2026-10-28T140435.160.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-300x169.jpg",
+        "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-768x432.jpg",
         "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg",
         "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
@@ -44363,6 +44383,36 @@
       "static_html": false,
       "status_code": 200,
       "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T122723.036.jpg"
+    },
+    "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg": {
+      "assets": null,
+      "etag": "\"6b2d0a17-1c02f\"",
+      "kind": "asset",
+      "last_modified": "Thu, 24 Dec 2026 12:03:35 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg",
+      "static_html": false,
+      "status_code": 200,
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-1024x576.jpg"
+    },
+    "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-300x169.jpg": {
+      "assets": null,
+      "etag": "\"6b2d0a17-53b1\"",
+      "kind": "asset",
+      "last_modified": "Thu, 24 Dec 2026 12:03:35 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-300x169.jpg",
+      "static_html": false,
+      "status_code": 200,
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-300x169.jpg"
+    },
+    "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-768x432.jpg": {
+      "assets": null,
+      "etag": "\"6b2d0a17-13c10\"",
+      "kind": "asset",
+      "last_modified": "Thu, 24 Dec 2026 12:03:35 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-768x432.jpg",
+      "static_html": false,
+      "status_code": 200,
+      "url": "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818-768x432.jpg"
     },
     "https://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-24T173243.818.jpg": {
       "assets": null,
