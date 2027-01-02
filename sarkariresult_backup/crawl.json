@@ -8,18 +8,18 @@
   "start_urls": [
     "https://sarkariresult.com.cm/"
   ],
-  "started_at": "2027-01-01T16:13:24.592669Z",
-  "finished_at": "2027-01-01T16:16:56.062149Z",
+  "started_at": "2027-01-02T14:56:52.124770Z",
+  "finished_at": "2027-01-02T15:00:06.319394Z",
   "completed": true,
   "termination_reason": "max_pages",
   "stats": {
     "pages_seen": 300,
-    "assets_queued": 2108,
-    "elapsed_seconds": 209.8405041694641,
+    "assets_queued": 2109,
+    "elapsed_seconds": 193.51538038253784,
     "pages_cached": 0,
     "assets_cached": 2004,
     "pages_written": 300,
-    "assets_written": 102,
+    "assets_written": 103,
     "errors": 2
   },
   "pages": [
@@ -4813,6 +4813,7 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-16T154234.005-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-16T154234.005.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -9605,6 +9606,7 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-26T184144.451-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-26T184144.451.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -11971,19 +11973,6 @@
       "depth": 0
     },
     {
-      "url": "https://sarkariresult.com.cm/cgpsc-adpo-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
       "url": "https://sarkariresult.com.cm/cgpsc-sse-2027/",
       "local_path": null,
       "status": "skipped",
@@ -13239,6 +13228,19 @@
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
       ],
       "depth": 0
+    },
+    {
+      "url": "https://sarkariresult.com.cm/cm-kamal-yojana/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
     },
     {
       "url": "https://sarkariresult.com.cm/coconut-development-various-post-2026/",
@@ -19821,19 +19823,6 @@
     },
     {
       "url": "https://sarkariresult.com.cm/indian-bank-apprentice-recruitment-2025/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
-      "url": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -29147,19 +29136,6 @@
       "depth": 0
     },
     {
-      "url": "https://sarkariresult.com.cm/pspcl-lineman-apprentice-2026/",
-      "local_path": null,
-      "status": "skipped",
-      "status_code": null,
-      "content_type": null,
-      "reason": "max_pages",
-      "errors": [],
-      "title": null,
-      "headings": [],
-      "assets": null,
-      "depth": 1
-    },
-    {
       "url": "https://sarkariresult.com.cm/punjab-pspcl-je-electrical-2026/",
       "local_path": null,
       "status": "skipped",
@@ -33134,15 +33110,15 @@
       "content_type": "text/html; charset=UTF-8",
       "reason": null,
       "errors": [],
-      "title": "Railway RRB Isolated Categories Application Status 2026 Out",
+      "title": "Railway RRB Isolated Categories Exam City Details 2027 Out",
       "headings": [
         {
           "level": 1,
-          "text": "Railway RRB Isolated Categories Application Status 2026"
+          "text": "Railway RRB Isolated Categories Exam City Details 2027"
         },
         {
           "level": 2,
-          "text": "Railway RRB Isolated Categories Application Status 2026 – Out"
+          "text": "Railway RRB Isolated Categories Exam City Details 2027 – Out"
         },
         {
           "level": 3,
@@ -33171,6 +33147,22 @@
         {
           "level": 6,
           "text": "SOME USEFUL IMPORTANT LINKS"
+        },
+        {
+          "level": 5,
+          "text": "Download Exam City Details"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
+        },
+        {
+          "level": 5,
+          "text": "Check Exam City Notice"
+        },
+        {
+          "level": 5,
+          "text": "Click Here"
         },
         {
           "level": 5,
@@ -41736,6 +41728,19 @@
         "https://www.googletagmanager.com/gtag/js?id=G-LZ32T0N2XE"
       ],
       "depth": 0
+    },
+    {
+      "url": "https://sarkariresult.com.cm/ukpsc-ro-aro-2027/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
     },
     {
       "url": "https://sarkariresult.com.cm/ukpsc-upper-pcs-2026/",
@@ -52153,6 +52158,19 @@
       "depth": 0
     },
     {
+      "url": "https://sarkariresult.com.cm/upsc-capf-ac-2025/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/upsc-capf-ac-2026/",
       "local_path": null,
       "status": "skipped",
@@ -54235,6 +54253,19 @@
     },
     {
       "url": "https://sarkariresult.com.cm/upsssc-assistant-boring-technician-2026/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
+      "url": "https://sarkariresult.com.cm/upsssc-assistant-deputy-controller-2027/",
       "local_path": null,
       "status": "skipped",
       "status_code": null,
@@ -57441,6 +57472,19 @@
       "depth": 0
     },
     {
+      "url": "https://sarkariresult.com.cm/upsssc-lower-pcs-2027/",
+      "local_path": null,
+      "status": "skipped",
+      "status_code": null,
+      "content_type": null,
+      "reason": "max_pages",
+      "errors": [],
+      "title": null,
+      "headings": [],
+      "assets": null,
+      "depth": 1
+    },
+    {
       "url": "https://sarkariresult.com.cm/upsssc-moharir-2022/",
       "local_path": "upsssc-moharir-2022/index.html",
       "status": "downloaded",
@@ -57844,7 +57888,7 @@
       "headings": [
         {
           "level": 1,
-          "text": "UPSSSC PET Result 2026"
+          "text": "UPSSSC Pre Eligibility Test PET Result 2026"
         },
         {
           "level": 2,
@@ -58061,6 +58105,7 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-30T152325.807-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-30T152325.807.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -59046,7 +59091,6 @@
       ],
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-18T222917.005-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-18T222917.005.jpg",
         "http://sarkariresult.com.cm/wp-content/uploads/2026/12/UPTET-February-2027-Date-Extend-Notice.png",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
@@ -65823,6 +65867,15 @@
       "status": "cached",
       "status_code": 304,
       "content_type": null,
+      "reason": null,
+      "errors": []
+    },
+    {
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-30T152325.807.jpg",
+      "local_path": "wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-30T152325.807.jpg",
+      "status": "downloaded",
+      "status_code": 200,
+      "content_type": "image/jpeg",
       "reason": null,
       "errors": []
     },

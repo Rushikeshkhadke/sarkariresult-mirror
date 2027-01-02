@@ -7896,6 +7896,16 @@
       "status_code": 200,
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-30T152325.807-1024x576.jpg"
     },
+    "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-30T152325.807.jpg": {
+      "assets": null,
+      "etag": "\"6b34d4d6-208cd\"",
+      "kind": "asset",
+      "last_modified": "Wed, 30 Dec 2026 09:54:30 GMT",
+      "path": "../sarkariresult_backup/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-30T152325.807.jpg",
+      "static_html": false,
+      "status_code": 200,
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-30T152325.807.jpg"
+    },
     "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-31T174942.028-1024x576.jpg": {
       "assets": null,
       "etag": "\"6b36489d-1db66\"",
@@ -9336,6 +9346,7 @@
     "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/": {
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-16T154234.005-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-16T154234.005.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -11276,6 +11287,7 @@
     "https://sarkariresult.com.cm/bpsc-aedo-nov26/": {
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-26T184144.451-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-26T184144.451.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -30993,6 +31005,7 @@
     "https://sarkariresult.com.cm/upsssc-pet-2026/": {
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-30T152325.807-1024x576.jpg",
+        "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Official-Sarkari-Result-Since-2009-2026-12-30T152325.807.jpg",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
         "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9762662687323163",
@@ -31314,7 +31327,6 @@
     "https://sarkariresult.com.cm/uptet-2027-feb-exam/": {
       "assets": [
         "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-18T222917.005-1024x576.jpg",
-        "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Official-Sarkari-Result-Since-2009-2026-11-18T222917.005.jpg",
         "http://sarkariresult.com.cm/wp-content/uploads/2026/12/UPTET-February-2027-Date-Extend-Notice.png",
         "https://fonts.googleapis.com/css?family=Times+New+Roman&display=swap",
         "https://news.google.com/swg/js/v1/publisher.js",
